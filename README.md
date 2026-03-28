@@ -1,91 +1,82 @@
-# Cloud Deployment Project
+# 🚀 Cloud Deployment Project (Flask + Docker)
 
 ## Overview
-This project demonstrates how to build and containerize a simple Flask web application using Docker.
+This project demonstrates how to build, containerize, and run a simple web application using Flask and Docker.
+
+It represents a basic backend service that can be deployed in a cloud environment, showcasing essential backend and deployment skills.
 
 ## Tech Stack
 - Python
 - Flask
 - Docker
 - Linux (WSL)
+- Git
+- GitHub
 
 ## Project Structure
-- app.py
-- requirements.txt
-- Dockerfile
-
-## How to Run
-
-### Without Docker
-```bash
-python app.py# 🚀 Cloud Deployment Project (Flask + Docker)
-
-## 📌 Overview
-This project demonstrates how to build, containerize, and run a simple web application using Flask and Docker.
-
-It represents a basic backend service that can be deployed in a cloud environment, showcasing essential DevOps and backend development skills.
-
----
-
-## 🛠 Tech Stack
-- Python (Flask)
-- Docker
-- Linux (WSL)
-- Git & GitHub
-
----
-
-## 📂 Project Structure
+```text
+.
 ├── app.py
 ├── requirements.txt
 ├── Dockerfile
-├── README.md
+└── README.md
+```
 
----
-
-## ⚙️ Features
+## Features
 - Lightweight Flask web server
-- Single endpoint returning a response
+- Simple endpoint returning a response
 - Dockerized for portability
-- Ready for cloud deployment
+- Ready for future cloud deployment
 
----
+## How to Run Locally
 
-## ▶️ Run Locally (Without Docker)
-
-1. Install dependencies:
+### Without Docker
 ```bash
 pip install -r requirements.txt
-2. Run the app:
 python app.py
-3.Open in browser:
-http://localhost:5000
+```
 
-🐳 Run with Docker
-1. Build Docker image:
+Then open:
+
+```text
+http://localhost:5000
+```
+
+## Run with Docker
+
+### Build Docker image
 ```bash
 docker build -t flask-app .
-2. Run container:
+```
+
+### Run container
+```bash
 docker run -p 5000:5000 flask-app
-3. Open in browser:
+```
+
+Then open:
+
+```text
 http://localhost:5000
+```
 
-🌐 Expected Output
+## Expected Output
+```text
 Hello Cloud Engineer!
+```
 
-🧠 What I Learned
-Backend development with Flask
-Containerization using Docker
-Linux command line usage
-Git version control workflow
-How to prepare an application for deployment
+## What I Learned
+- How to build a simple backend service with Flask
+- How to containerize an application using Docker
+- Basic Linux command-line workflow
+- Basic Git and GitHub version control workflow
+- How to prepare an application for deployment
 
-🚀 Future Improvements
-Add database integration (PostgreSQL / Redis)
-Use Docker Compose for multi-service architecture
-Deploy to cloud platforms (AWS / Alibaba Cloud)
-Implement CI/CD with GitHub Actions
+## Future Improvements
+- Add database integration such as PostgreSQL
+- Use Docker Compose for multi-service setup
+- Deploy the app to a cloud platform
+- Add CI/CD with GitHub Actions
 
-👤 Author
-
+## Author
 Jason421412
